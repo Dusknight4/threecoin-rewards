@@ -1,6 +1,6 @@
 {
-  "root": "0x97444380c05e04a6c2009f1ddbdcb24eab9702effe3da32d711f2d79e5a4edd0",
-  "updatedAt": 1798014175,
+  "root": "0x2dc2d73760189c5003dfa4ef356725f32f23663d6d529349db3830bb942b13c6",
+  "updatedAt": 1798017906,
   "campaigns": [
     {
       "id": "0",
@@ -12,10 +12,10 @@
       "end": 1795730239,
       "amount": "950012836254469",
       "eligible": 1,
-      "totalValueUsd": 61.75359623570956,
-      "totalWeightUsd": 162.147063722,
+      "totalValueUsd": 61.776289740731364,
+      "totalWeightUsd": 162.234065108,
       "active": false,
-      "tokenUsd": 1277.3,
+      "tokenUsd": 1273.85618487714,
       "perYear": 0.34675468523288117,
       "aprAtEcm1": null
     },
@@ -29,10 +29,10 @@
       "end": 1796165021,
       "amount": "341358844198477",
       "eligible": 1,
-      "totalValueUsd": 61.75359623570956,
-      "totalWeightUsd": 162.147063722,
+      "totalValueUsd": 61.776289740731364,
+      "totalWeightUsd": 162.234065108,
       "active": false,
-      "tokenUsd": 1277.3,
+      "tokenUsd": 1273.85618487714,
       "perYear": 0.12459597813244411,
       "aprAtEcm1": null
     },
@@ -46,10 +46,10 @@
       "end": 1796403107,
       "amount": "908180080883181",
       "eligible": 1,
-      "totalValueUsd": 61.75359623570956,
-      "totalWeightUsd": 162.147063722,
+      "totalValueUsd": 61.776289740731364,
+      "totalWeightUsd": 162.234065108,
       "active": false,
-      "tokenUsd": 1277.3,
+      "tokenUsd": 1273.85618487714,
       "perYear": 0.33148572952236105,
       "aprAtEcm1": null
     },
@@ -63,10 +63,10 @@
       "end": 1796533316,
       "amount": "1028139528353453",
       "eligible": 1,
-      "totalValueUsd": 61.75359623570956,
-      "totalWeightUsd": 162.147063722,
+      "totalValueUsd": 61.776289740731364,
+      "totalWeightUsd": 162.234065108,
       "active": false,
-      "tokenUsd": 1277.3,
+      "tokenUsd": 1273.85618487714,
       "perYear": 0.37527092784901034,
       "aprAtEcm1": null
     },
@@ -80,10 +80,10 @@
       "end": 1796641830,
       "amount": "1075876008408763",
       "eligible": 1,
-      "totalValueUsd": 61.75359623570956,
-      "totalWeightUsd": 162.147063722,
+      "totalValueUsd": 61.776289740731364,
+      "totalWeightUsd": 162.234065108,
       "active": false,
-      "tokenUsd": 1277.3,
+      "tokenUsd": 1273.85618487714,
       "perYear": 0.3926947430691985,
       "aprAtEcm1": null
     },
@@ -97,10 +97,10 @@
       "end": 1796902438,
       "amount": "392026060328723",
       "eligible": 1,
-      "totalValueUsd": 61.75359623570956,
-      "totalWeightUsd": 162.147063722,
+      "totalValueUsd": 61.776289740731364,
+      "totalWeightUsd": 162.234065108,
       "active": false,
-      "tokenUsd": 1277.3,
+      "tokenUsd": 1273.85618487714,
       "perYear": 0.1430895120199839,
       "aprAtEcm1": null
     },
@@ -114,10 +114,10 @@
       "end": 1797097854,
       "amount": "817186141011043",
       "eligible": 1,
-      "totalValueUsd": 61.75359623570956,
-      "totalWeightUsd": 162.147063722,
+      "totalValueUsd": 61.776289740731364,
+      "totalWeightUsd": 162.234065108,
       "active": false,
-      "tokenUsd": 1277.3,
+      "tokenUsd": 1273.85618487714,
       "perYear": 0.2982729414690307,
       "aprAtEcm1": null
     },
@@ -131,12 +131,12 @@
       "end": 1798073671,
       "amount": "995851837962302",
       "eligible": 1,
-      "totalValueUsd": 61.75359623570956,
-      "totalWeightUsd": 162.147063722,
+      "totalValueUsd": 61.776289740731364,
+      "totalWeightUsd": 162.234065108,
       "active": true,
-      "tokenUsd": 1277.3,
+      "tokenUsd": 1273.85618487714,
       "perYear": 0.36348592085624026,
-      "aprAtEcm1": 2.863330090920927
+      "aprAtEcm1": 2.854078692352582
     }
   ],
   "decimals": {
@@ -144,85 +144,85 @@
   },
   "targets": {
     "lp": {
-      "valueUsd": 61.75359623570956,
-      "weightUsd": 162.1470637224153,
+      "valueUsd": 61.776289740731364,
+      "weightUsd": 162.2340651078525,
       "deposits": 1
     },
     "all": {
-      "valueUsd": 61.75359623570956,
-      "weightUsd": 162.1470637224153,
+      "valueUsd": 61.776289740731364,
+      "weightUsd": 162.2340651078525,
       "deposits": 1
     }
   },
   "deposits": {
     "v1": {
       "owner": "0xE4bcDc619C581a70a91307C3d6aF2159Ee3C0248",
-      "valueUsd": 61.75359623570956,
+      "valueUsd": 61.776289740731364,
       "stakedAt": 1794373392,
-      "ecm": 2.6257104623269267,
+      "ecm": 2.626154237956535,
       "slices": [
         [
-          0.121682,
+          0.121758,
           1794373392
         ],
         [
-          0.11476,
+          0.114507,
           1794373392
         ],
         [
-          0.133597,
+          0.1335,
           1794373392
         ],
         [
-          0.106384,
+          0.106389,
           1794373392
         ],
         [
-          0.060322,
+          0.060347,
           1794373392
         ],
         [
-          0.07458,
+          0.074287,
           1794373392
         ],
         [
-          0.121004,
+          0.12099,
           1794373392
         ],
         [
-          0.077677,
+          0.076222,
           1794373392
         ],
         [
-          0.084497,
+          0.086357,
           1794373392
         ],
         [
-          0.010264,
+          0.01027,
           1794373392
         ],
         [
-          0.014586,
+          0.01455,
           1794373392
         ],
         [
-          0.012565,
+          0.012566,
           1794373392
         ],
         [
-          0.019909,
+          0.019919,
           1794373392
         ],
         [
-          0.010578,
+          0.010828,
           1794373392
         ],
         [
-          0.014362,
+          0.014364,
           1794373392
         ],
         [
-          0.023232,
+          0.023146,
           1794373392
         ]
       ]
@@ -231,7 +231,7 @@
   "claims": {
     "0xE4bcDc619C581a70a91307C3d6aF2159Ee3C0248": {
       "0x9B034262e0095210ab9ddec60199741a8a1FbFe7": {
-        "amount": "5822876696759148",
+        "amount": "5865880437585969",
         "proof": []
       }
     }
