@@ -1,6 +1,6 @@
 {
   "root": "0x40addefeb84687a5f2e7d44ce8885cd92fa77a9ab7acbfe1dd4bd475bd362346",
-  "updatedAt": 1798619248,
+  "updatedAt": 1798622914,
   "campaigns": [
     {
       "id": "0",
@@ -12,10 +12,10 @@
       "end": 1795730239,
       "amount": "950012836254469",
       "eligible": 1,
-      "totalValueUsd": 62.15449598765855,
-      "totalWeightUsd": 167.340686245,
+      "totalValueUsd": 62.27697895556727,
+      "totalWeightUsd": 167.693746695,
       "active": false,
-      "tokenUsd": 1285.07133817319,
+      "tokenUsd": 1284.19244410395,
       "perYear": 0.34675468523288117,
       "aprAtEcm1": null
     },
@@ -29,10 +29,10 @@
       "end": 1796165021,
       "amount": "341358844198477",
       "eligible": 1,
-      "totalValueUsd": 62.15449598765855,
-      "totalWeightUsd": 167.340686245,
+      "totalValueUsd": 62.27697895556727,
+      "totalWeightUsd": 167.693746695,
       "active": false,
-      "tokenUsd": 1285.07133817319,
+      "tokenUsd": 1284.19244410395,
       "perYear": 0.12459597813244411,
       "aprAtEcm1": null
     },
@@ -46,10 +46,10 @@
       "end": 1796403107,
       "amount": "908180080883181",
       "eligible": 1,
-      "totalValueUsd": 62.15449598765855,
-      "totalWeightUsd": 167.340686245,
+      "totalValueUsd": 62.27697895556727,
+      "totalWeightUsd": 167.693746695,
       "active": false,
-      "tokenUsd": 1285.07133817319,
+      "tokenUsd": 1284.19244410395,
       "perYear": 0.33148572952236105,
       "aprAtEcm1": null
     },
@@ -63,10 +63,10 @@
       "end": 1796533316,
       "amount": "1028139528353453",
       "eligible": 1,
-      "totalValueUsd": 62.15449598765855,
-      "totalWeightUsd": 167.340686245,
+      "totalValueUsd": 62.27697895556727,
+      "totalWeightUsd": 167.693746695,
       "active": false,
-      "tokenUsd": 1285.07133817319,
+      "tokenUsd": 1284.19244410395,
       "perYear": 0.37527092784901034,
       "aprAtEcm1": null
     },
@@ -80,10 +80,10 @@
       "end": 1796641830,
       "amount": "1075876008408763",
       "eligible": 1,
-      "totalValueUsd": 62.15449598765855,
-      "totalWeightUsd": 167.340686245,
+      "totalValueUsd": 62.27697895556727,
+      "totalWeightUsd": 167.693746695,
       "active": false,
-      "tokenUsd": 1285.07133817319,
+      "tokenUsd": 1284.19244410395,
       "perYear": 0.3926947430691985,
       "aprAtEcm1": null
     },
@@ -97,10 +97,10 @@
       "end": 1796902438,
       "amount": "392026060328723",
       "eligible": 1,
-      "totalValueUsd": 62.15449598765855,
-      "totalWeightUsd": 167.340686245,
+      "totalValueUsd": 62.27697895556727,
+      "totalWeightUsd": 167.693746695,
       "active": false,
-      "tokenUsd": 1285.07133817319,
+      "tokenUsd": 1284.19244410395,
       "perYear": 0.1430895120199839,
       "aprAtEcm1": null
     },
@@ -114,10 +114,10 @@
       "end": 1797097854,
       "amount": "817186141011043",
       "eligible": 1,
-      "totalValueUsd": 62.15449598765855,
-      "totalWeightUsd": 167.340686245,
+      "totalValueUsd": 62.27697895556727,
+      "totalWeightUsd": 167.693746695,
       "active": false,
-      "tokenUsd": 1285.07133817319,
+      "tokenUsd": 1284.19244410395,
       "perYear": 0.2982729414690307,
       "aprAtEcm1": null
     },
@@ -131,10 +131,10 @@
       "end": 1798073671,
       "amount": "995851837962302",
       "eligible": 1,
-      "totalValueUsd": 62.15449598765855,
-      "totalWeightUsd": 167.340686245,
+      "totalValueUsd": 62.27697895556727,
+      "totalWeightUsd": 167.693746695,
       "active": false,
-      "tokenUsd": 1285.07133817319,
+      "tokenUsd": 1284.19244410395,
       "perYear": 0.36348592085624026,
       "aprAtEcm1": null
     }
@@ -144,85 +144,85 @@
   },
   "targets": {
     "lp": {
-      "valueUsd": 62.15449598765855,
-      "weightUsd": 167.3406862450071,
+      "valueUsd": 62.27697895556727,
+      "weightUsd": 167.69374669506936,
       "deposits": 1
     },
     "all": {
-      "valueUsd": 62.15449598765855,
-      "weightUsd": 167.3406862450071,
+      "valueUsd": 62.27697895556727,
+      "weightUsd": 167.69374669506936,
       "deposits": 1
     }
   },
   "deposits": {
     "v1": {
       "owner": "0xE4bcDc619C581a70a91307C3d6aF2159Ee3C0248",
-      "valueUsd": 62.15449598765855,
+      "valueUsd": 62.27697895556727,
       "stakedAt": 1794373392,
-      "ecm": 2.692334377198303,
+      "ecm": 2.692708437490421,
       "slices": [
         [
-          0.119955,
+          0.119831,
           1794373392
         ],
         [
-          0.116288,
+          0.115907,
           1794373392
         ],
         [
-          0.135166,
+          0.134826,
           1794373392
         ],
         [
-          0.104688,
+          0.104292,
           1794373392
         ],
         [
-          0.060814,
+          0.060852,
           1794373392
         ],
         [
-          0.075262,
+          0.075257,
           1794373392
         ],
         [
-          0.118967,
+          0.119563,
           1794373392
         ],
         [
-          0.076326,
+          0.076814,
           1794373392
         ],
         [
-          0.086577,
+          0.086378,
           1794373392
         ],
         [
-          0.010817,
+          0.010811,
           1794373392
         ],
         [
-          0.014354,
+          0.014371,
           1794373392
         ],
         [
-          0.012719,
+          0.012763,
           1794373392
         ],
         [
-          0.020772,
+          0.020756,
           1794373392
         ],
         [
-          0.009866,
+          0.009889,
           1794373392
         ],
         [
-          0.014153,
+          0.014167,
           1794373392
         ],
         [
-          0.023274,
+          0.023523,
           1794373392
         ]
       ]
